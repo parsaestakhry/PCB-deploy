@@ -1,0 +1,8 @@
+services:
+  detector:
+    build: .
+    image: pcb-detector
+    volumes:
+      - ./test_images:/app/input
+      - ./out:/app/output
+    command: ["--conf", "0.25"]

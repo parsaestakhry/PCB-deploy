@@ -61,7 +61,7 @@ The 239 defect-free test images check that the model doesn't raise false alarms 
 | Setting | Value |
 |---|---|
 | Framework | Ultralytics YOLO |
-| Model | <!-- TODO: e.g. yolo26n --> |
+| Model | YOLO 26 S
 | Image size | 320 × 320 |
 | Epochs | 40 |
 | Hardware | Google Colab GPU |
